@@ -24,3 +24,4 @@ local.settings.json
 
 # Disposable planning preview artifacts
 .azure/.preview-temp/
+.copilot-azure/
